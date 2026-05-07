@@ -1,0 +1,6 @@
+Absent students marked successfully.
+
+Total absent students: 1
+
+Absent Students:
+Sahil
